@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorting Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Sorting Algorithm Visualizer</h1>
+        <div class="subtitle">Bubble · Selection · Insertion · Merge · Quick Sort</div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <button id="generateBtn" class="primary">New Array</button>
+      <button id="pauseBtn" class="pause" disabled>Pause</button>
+      <button class="algo-btn" data-algo="bubble">Bubble</button>
+      <button class="algo-btn" data-algo="selection">Selection</button>
+      <button class="algo-btn" data-algo="insertion">Insertion</button>
+      <button class="algo-btn" data-algo="merge">Merge</button>
+      <button class="algo-btn" data-algo="quick">Quick</button>
+
+      <div class="slider-group">
+        <label for="sizeSlider">Size</label>
+        <input id="sizeSlider" type="range" min="10" max="60" value="30" />
+        <label for="speedSlider">Speed</label>
+        <input id="speedSlider" type="range" min="1" max="100" value="65" />
+      </div>
+    </div>
+
+    <div class="stats">
+      <div>Algorithm: <strong id="algoName">—</strong></div>
+      <div>Time Complexity: <strong id="complexity">—</strong></div>
+      <div>Comparisons: <strong id="comparisons">0</strong></div>
+      <div>Writes / Swaps: <strong id="swaps">0</strong></div>
+    </div>
+
+    <div id="bars"></div>
+
+    <div class="legend">
+      <span><span class="dot" style="background: var(--bar)"></span>Unsorted</span>
+      <span><span class="dot" style="background: var(--compare)"></span>Comparing</span>
+      <span><span class="dot" style="background: var(--swap)"></span>Swapping / Writing</span>
+      <span><span class="dot" style="background: var(--sorted)"></span>Sorted</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
